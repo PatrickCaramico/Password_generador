@@ -129,7 +129,7 @@ body {
     transition: transform 0.2s;
 }
 
-.copy-btn img {
+.copy-btn svg {
     width: 24px;
     height: 24px;
 }
