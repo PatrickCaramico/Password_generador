@@ -114,6 +114,13 @@ body {
     white-space: nowrap;
 }
 
+.copy-feedback {
+    min-height: 1.2em;
+    margin: -15px 0 10px;
+    font-size: 0.9rem;
+    color: #555;
+}
+
 .copy-btn {
     background: none;
     border: none;

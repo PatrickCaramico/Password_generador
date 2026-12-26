@@ -1,6 +1,6 @@
 # Gerador de Senhas
 
-Este é um projeto de um **Gerador de Senhas** simples e funcional, criado com tecnologias web front-end. Ele permite ao usuário gerar senhas seguras e aleatórias com base em critérios personalizáveis, como comprimento e tipos de caracteres. O projeto também inclui um indicador de força para avaliar a segurança da senha gerada e um histórico das senhas criadas.
+Este é um projeto de um **Gerador de Senhas** simples e funcional, criado com tecnologias web front-end. Ele permite ao usuário gerar senhas aleatórias com `crypto.getRandomValues()` (gerador criptográfico do navegador), com base em critérios personalizáveis, como comprimento e tipos de caracteres. O projeto também inclui um indicador de força para avaliar a segurança da senha gerada e um histórico das senhas criadas.
 
 ---
 
@@ -39,6 +39,19 @@ Para rodar o projeto localmente, siga estes passos:
 3.  Abra o arquivo `index.html` em seu navegador para começar.
 
 **Observação:** Para um funcionamento ideal de todas as funcionalidades, recomendamos usar uma extensão de servidor local, como o **Live Server** para VS Code.
+
+---
+
+### 🔒 Segurança
+
+* Toda senha gerada contém ao menos um caractere de cada categoria marcada.
+* As senhas são geradas no navegador e não são enviadas nem salvas: o histórico guarda as últimas 5 apenas em memória e some ao recarregar a página.
+
+**Testes** (Node 20 ou superior, sem instalar nada):
+
+```bash
+node --test
+```
 
 ---
 
