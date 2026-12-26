@@ -114,6 +114,13 @@ body {
     white-space: nowrap;
 }
 
+.copy-feedback {
+    min-height: 1.2em;
+    margin: -15px 0 10px;
+    font-size: 0.9rem;
+    color: #555;
+}
+
 .copy-btn {
     background: none;
     border: none;
@@ -122,7 +129,7 @@ body {
     transition: transform 0.2s;
 }
 
-.copy-btn img {
+.copy-btn svg {
     width: 24px;
     height: 24px;
 }
